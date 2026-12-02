@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Basics</title>
+</head>
+
+<body>
+
+    <h1>JavaScript Basics</h1>
+    <p id="result"></p>
+
+    <script>
+        let number = 5;
+        let total = number + 3;
+        let message = "";
+
+        if (total >= 8) {
+            message = "The total is 8 or more.";
+        } else {
+            message = "The total is less than 8.";
+        }
+
+        for (let i = 1; i <= 3; i++) {
+            message += "Number " + i;
+        }
+
+        document.getElementById("result").textContent = message;
+    </script>
+
+</body>
+</html>
+
